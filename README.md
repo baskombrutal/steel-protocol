@@ -19,9 +19,6 @@ earn a pro-rata share of protocol ETH revenue.
 | VeSteelV2 (staking) | `0xD5116ca699eD6CA186BC07f46B3c851D1A483aa2` | [explorer](https://robinhoodchain.blockscout.com/address/0xD5116ca699eD6CA186BC07f46B3c851D1A483aa2) |
 | STEEL/ETH LP | `0x2d86d7329EEC64BBaD520631D6716a4fB41BD52a` | [explorer](https://robinhoodchain.blockscout.com/address/0x2d86d7329EEC64BBaD520631D6716a4fB41BD52a) |
 
-> **Note on naming:** the token is `Steel` in this repo. On-chain it is deployed and verified under its
-> legacy contract name **`VeinToken`** — identical logic, token name **Steel** / symbol **STEEL**.
-
 ## Architecture
 
 - **`src/Steel.sol`** — fixed-supply ERC20. Hard cap **500,000 STEEL** enforced on every mint. The mine is
